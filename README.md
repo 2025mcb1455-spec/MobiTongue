@@ -4,6 +4,11 @@
 
 Instead of bulky chin mounts or sip-and-puff tubes, MobiTongue uses a small custom 3D-printed retainer fitted to the roof of the mouth. Simple tongue touches on the retainer are translated into wireless driving commands and tested on a 4-wheel RC car testbed along with a live web dashboard.
 
+## Demo Videos
+
+- **Working Prototype Walkthrough:** [Watch on Google Drive](https://drive.google.com/file/d/1AaifMY3z8Qd5_fFS-EYAoMnOOGvSwVvx/view)
+- **Live Test Bench Demo:** [Watch on Google Drive](https://drive.google.com/file/d/1CkOZTIfyb--Q7dWX7np9-gofLsajR0ER/view)
+
 ## How It Works
 
 1. **Tongue Sensing:** Two thin, flexible 4×8 pressure sensor arrays (64 cells total) mounted on a custom palatal retainer detect where and how firmly the tongue presses.
